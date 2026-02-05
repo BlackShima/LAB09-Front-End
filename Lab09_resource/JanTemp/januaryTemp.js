@@ -33,8 +33,17 @@ fs.writeFile('sfjanaverages.txt', january, (err) => {
         
         // Display each line in the array
         lines.forEach((line, index) => {
-            if (line) { // Only display non-empty lines
-                console.log(`Day ${index + 1}: ${line}`);
+            if (line) {
+                const temps = line.split(',');
+                const mean = temps[0];
+                const low = temps[1];
+                const high = temps[2];
+                
+                console.log(`Day${index + 1}`);
+                console.log(`Mean:${mean}`);
+                console.log(`Low:${low}`);
+                console.log(`High:${high}`);
+                console.log('');
             }
         });
     });
