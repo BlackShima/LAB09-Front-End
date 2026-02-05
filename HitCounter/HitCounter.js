@@ -3,6 +3,7 @@ const fs = require('fs');
 const app = express();
 
 app.get('/', (req, res) => {
+    
     // Read the current counter value from counter.txt
     fs.readFile('counter.txt', 'utf8', (err, data) => {
         if (err) {
